@@ -1,0 +1,9 @@
+sentence-transformers==3.0.1
+faiss-cpu==1.8.0.post1
+rank-bm25==0.2.2
+anthropic==0.34.2
+numpy>=1.26.4
+pandas==2.2.2
+matplotlib==3.9.0
+python-dotenv==1.0.1
+tqdm==4.66.4
